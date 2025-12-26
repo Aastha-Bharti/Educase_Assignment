@@ -24,7 +24,7 @@ const Profile = () => {
             
             <div className="relative">
               <img
-                src="/public/assets/img.png"
+                src="/assets/img.png"
                 alt="Profile"
                 className="w-16 h-16 rounded-full object-cover"
               />
